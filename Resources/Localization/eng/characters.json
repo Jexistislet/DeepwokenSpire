@@ -1,0 +1,16 @@
+{
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.title": "Contractor",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.titleObject": "Contractor",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.description": "From this moment on, your heart is forever bound to Zi'eer, the Fourth Prophet of the Ministry. You swear to serve his will, whatever the cost.",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.pronounObject": "them",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.pronounSubject": "they",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.pronounPossessive": "theirs",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.possessiveAdjective": "their",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.aromaPrinciple": "[sine][color=#1D2C3C]I swear to uphold my oath until the day I fall.[/color][/sine]",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.banter.alive.endTurnPing": "I pray for release.",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.banter.dead.endTurnPing": "...",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.eventDeathPrevention": "My soul resonates with the Song.",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.goldMonologue": "[sine]What a remarkable find![/sine]",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.cardsModifierTitle": "Contractor Cards",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.cardsModifierDescription": "Contractor cards will now appear in rewards and shops."
+}

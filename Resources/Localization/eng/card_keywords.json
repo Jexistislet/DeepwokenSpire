@@ -1,0 +1,20 @@
+{
+  "DEEPWOKEN_SPIRE_KEYWORD_CONTRACTOR.title": "[color=#24100E]Contractor[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_CONTRACTOR.description": "[color=#24100E]Contractor[/color]-exclusive [color=#192C3E]Oath[/color] cards.\n[color=#192C3E]Oath[/color]: [gold]Eternal[/gold], [gold]Innate[/gold], [gold]Retain[/gold].",
+  "DEEPWOKEN_SPIRE_KEYWORD_WEAPON.title": "[color=#605C52]Weapon[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_WEAPON.description": "[color=#605C52]Weapons[/color] can be upgraded repeatedly.",
+  "DEEPWOKEN_SPIRE_KEYWORD_FLAMECHARM.title": "Flamecharm",
+  "DEEPWOKEN_SPIRE_KEYWORD_FLAMECHARM.description": "",
+  "DEEPWOKEN_SPIRE_KEYWORD_FROSTDRAW.title": "Frostdraw",
+  "DEEPWOKEN_SPIRE_KEYWORD_FROSTDRAW.description": "",
+  "DEEPWOKEN_SPIRE_KEYWORD_THUNDERCALL.title": "Thundercall",
+  "DEEPWOKEN_SPIRE_KEYWORD_THUNDERCALL.description": "",
+  "DEEPWOKEN_SPIRE_KEYWORD_GALEBREATHE.title": "Galebreathe",
+  "DEEPWOKEN_SPIRE_KEYWORD_GALEBREATHE.description": "",
+  "DEEPWOKEN_SPIRE_KEYWORD_SHADOWCAST.title": "Shadowcast",
+  "DEEPWOKEN_SPIRE_KEYWORD_SHADOWCAST.description": "When this card deals damage, gain [gold]Shadow[/gold] equal to the enemy's [gold]Weak[/gold] stacks.",
+  "DEEPWOKEN_SPIRE_KEYWORD_IRONSING.title": "Ironsing",
+  "DEEPWOKEN_SPIRE_KEYWORD_IRONSING.description": "",
+  "DEEPWOKEN_SPIRE_KEYWORD_BLOODREND.title": "Bloodrend",
+  "DEEPWOKEN_SPIRE_KEYWORD_BLOODREND.description": ""
+}

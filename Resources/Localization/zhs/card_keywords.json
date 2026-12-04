@@ -1,0 +1,20 @@
+{
+  "DEEPWOKEN_SPIRE_KEYWORD_CONTRACTOR.title": "[color=#AA0000]契约者[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_CONTRACTOR.description": "[color=Contractor]契约者[/color]专属[color=#192C3E]誓言[/color]卡牌。\n[color=#192C3E]誓言[/color]：[gold]永恒[/gold]、[gold]固有[/gold]、[gold]保留[/gold]。",
+  "DEEPWOKEN_SPIRE_KEYWORD_WEAPON.title": "[color=#535249]武器[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_WEAPON.description": "[color=Weapon]武器[/color]可以反复锻造。",
+  "DEEPWOKEN_SPIRE_KEYWORD_FLAMECHARM.title": "[color=#FFA046]驭焰[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_FLAMECHARM.description": "",
+  "DEEPWOKEN_SPIRE_KEYWORD_FROSTDRAW.title": "[color=#5CFFFF]引霜[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_FROSTDRAW.description": "",
+  "DEEPWOKEN_SPIRE_KEYWORD_THUNDERCALL.title": "[color=#FBFF00]唤雷[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_THUNDERCALL.description": "",
+  "DEEPWOKEN_SPIRE_KEYWORD_GALEBREATHE.title": "[color=#A7FF7E]息风[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_GALEBREATHE.description": "",
+  "DEEPWOKEN_SPIRE_KEYWORD_SHADOWCAST.title": "[color=#9B5CFF]塑影[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_SHADOWCAST.description": "[color=Shadowcast]塑影[/color]卡牌造成伤害时，获得等量于生物[gold]虚弱[/gold]层数的[gold]暗影[/gold]。",
+  "DEEPWOKEN_SPIRE_KEYWORD_IRONSING.title": "[color=#E6E6E6]咏铁[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_IRONSING.description": "",
+  "DEEPWOKEN_SPIRE_KEYWORD_BLOODREND.title": "[color=#AD3535]裂血[/color]",
+  "DEEPWOKEN_SPIRE_KEYWORD_BLOODREND.description": ""
+}

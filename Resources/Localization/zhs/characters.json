@@ -1,0 +1,16 @@
+{
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.title": "契约者",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.titleObject": "契约者",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.description": "自此，你的心便与教团第四先知齐尔永久相系。你立誓遵奉他的意志，为他效命，不惜任何代价。",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.pronounObject": "其",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.pronounSubject": "其",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.pronounPossessive": "其",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.possessiveAdjective": "其",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.aromaPrinciple": "[sine][color=Contractor]立誓终生恪守，直至陨落之日。[/color][/sine]",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.banter.alive.endTurnPing": "我祈求解脱。",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.banter.dead.endTurnPing": "……",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.eventDeathPrevention": "我的灵魂与颂歌共鸣。",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.goldMonologue": "[sine]这可真是个了不得的发现！[/sine]",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.cardsModifierTitle": "契约者卡牌",
+  "DEEPWOKEN_SPIRE_CHARACTER_CONTRACTOR.cardsModifierDescription": "契约者的卡牌现在会出现在奖励和商店中。"
+}
